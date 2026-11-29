@@ -1,5 +1,9 @@
 # Hospital Triage Database — Schema Design
 
+## Team
+
+Creator: Reece Hannah
+
 ## Overview
 
 This database models a hospital triage system: patients arrive, are assessed and
